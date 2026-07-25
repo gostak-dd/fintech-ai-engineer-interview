@@ -4,7 +4,7 @@ A compact, tool-calling **banking AI agent** built as part of a FinTech AI Engin
 
 ## 📺 Walkthrough Video
 
-> **Watch the walkthrough:** [FinTech AI Engineer Interview — Walkthrough](https://www.youtube.com/watch?v=REPLACE_ME) &nbsp;*(placeholder — swap in the real link)*
+> **Watch the walkthrough:** [FinTech AI Engineer Interview — Walkthrough]([https://www.youtube.com/watch?v=REPLACE_ME](https://youtu.be/qldx2jQumzo)) &nbsp;
 
 <!-- To embed a clickable thumbnail, replace REPLACE_ME with the video ID:
 [![Watch the walkthrough](https://img.youtube.com/vi/REPLACE_ME/maxresdefault.jpg)](https://www.youtube.com/watch?v=REPLACE_ME)
